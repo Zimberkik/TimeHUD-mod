@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "timehud",
+    "name": "Time HUD & Scoreboard Hider",
+    "description": "Minimalist real-time clock and a scoreboard hider (toggle with K). State persistence added.",
+    "version": "1.1",
+    "mcversion": "1.8.9",
+    "logoFile": "timehud.png",
+    "authorList": ["Zimberkik"],
+    "credits": "Created with DeepSeek AI"
+  }
+]

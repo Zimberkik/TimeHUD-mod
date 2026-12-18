@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "package": "com.example.timehud.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MixinGuiIngame"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
