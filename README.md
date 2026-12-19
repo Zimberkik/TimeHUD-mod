@@ -4,6 +4,10 @@ Forge 1.8.9 - a clock on your screen, drawn through a GuiIngame mixin.
 
 **Minecraft:** 1.8.9 · **Лоадер:** Forge
 
+## 📸 Screenshot
+
+![TimeHUD](screenshots/timehud.jpg)
+
 ## Что делает
 
 - Часы на экране во время игры
